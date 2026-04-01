@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+.ruff_cache/
+
+output/
+test.txt
+.env
+*.bak
+
+Alice:
+Bob:
+Animaln
+Bn
+Cn

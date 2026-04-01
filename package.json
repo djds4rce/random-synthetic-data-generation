@@ -1,0 +1,14 @@
+{
+  "name": "mermaidjs-data-gen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic data generation for Mermaid.js diagram fine-tuning",
+  "scripts": {
+    "verify": "node verify.js",
+    "generate": "python generate_data.py"
+  },
+  "dependencies": {
+    "mermaid": "^11.4.0",
+    "jsdom": "^25.0.0"
+  }
+}
